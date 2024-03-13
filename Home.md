@@ -11,4 +11,4 @@
 ### Heading
 Welcome to the SSD-Section1 wiki!
 
-[Mail Me](eman.shadi.h@gmail.com)
+[Mail Me](eman.h@gmail.com)
