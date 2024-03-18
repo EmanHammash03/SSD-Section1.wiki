@@ -11,3 +11,7 @@ Edugate is a shortcut for "educational gateway." It's a platform designed to boo
 # How to find edugate ?
 1. Open Chrome and search for Applied Science Private University (https://www.asu.edu.jo/en/Pages/default.aspx)
 2. When you open the university website scroll and Click on edugate
+
+![](https://github.com/EmanHammash03/SSD-Section1/blob/main/Screenshot%202024-03-19%20010410.png)
+
+# How To signin ?
