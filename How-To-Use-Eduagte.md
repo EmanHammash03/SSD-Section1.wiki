@@ -26,15 +26,18 @@ And Sign in with the account that the university get you
 # How to find your courses?
 
 Here where you find your courses in boxes like THIS!!
+
 ![](https://github.com/EmanHammash03/SSD-Section1/blob/main/Screenshot%202024-03-18%20221946.png)
 
 
 # What in Courses?
 
 You will find Course material or course assignment with different icons
+
 ![](https://github.com/EmanHammash03/SSD-Section1/blob/main/Screenshot%202024-03-18%20222131.png)
 
 # How to Submit Your Assignment?
 
 Here you can submit your assignments in this blue box 
+
 ![](https://github.com/EmanHammash03/SSD-Section1/blob/main/Screenshot%202024-03-18%20222206.png)
