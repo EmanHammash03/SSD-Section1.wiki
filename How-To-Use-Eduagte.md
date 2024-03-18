@@ -15,7 +15,7 @@ Edugate is a shortcut for "educational gateway." It's a platform designed to boo
 ![](https://github.com/EmanHammash03/SSD-Section1/blob/main/Screenshot%202024-03-19%20010410.png)
 
 # How To signin ?
-There's a two types when you login you should click on the asu blue button like this 
+There's a two types when you login you should click on the asu white button like this 
+And Sign in with the account that the university get you 
 
-
-![](https://github.com/EmanHammash03/SSD-Section1/blob/main/Screenshot%202024-03-19%20010410.png)
+![](https://github.com/EmanHammash03/SSD-Section1/blob/main/Screenshot%202024-03-19%20010805.png)
