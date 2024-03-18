@@ -20,3 +20,7 @@ There's a two types when you login you should click on the asu white button like
 And Sign in with the account that the university get you 
 
 ![](https://github.com/EmanHammash03/SSD-Section1/blob/main/Screenshot%202024-03-19%20010805.png)
+
+# How to find your courses?
+Here where you find your courses in boxes like THIS!!
+
