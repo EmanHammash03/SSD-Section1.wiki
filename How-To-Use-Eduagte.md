@@ -1,9 +1,10 @@
-# Edugate ASU
+
 1. [Introduction](#table1)
 1. [What is edugate?](# What is edugate?)
 2. How to find edugate?
 3. How To sign in?
 4. How to find your courses?
+5. What in Courses?
 
 
 # What is edugate?
@@ -23,4 +24,8 @@ And Sign in with the account that the university get you
 
 # How to find your courses?
 Here where you find your courses in boxes like THIS!!
+![](https://github.com/EmanHammash03/SSD-Section1/blob/main/Screenshot%202024-03-18%20222206.png)
+
+# What in Courses?
+
 
