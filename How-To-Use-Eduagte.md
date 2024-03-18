@@ -1,8 +1,7 @@
 
-1. [Introduction](#table1)
-1. [What is Edugate?](# What is edugate?)
-2. How To Find Edugate?
-3. How To Sign In?
+1. [What is Edugate?](#What-is-edugate)
+2. [How To Find Edugate?](#how-to-find-edugate-)
+3. [How To Sign In?](How-To-signin)
 4. How To Find Your Courses?
 5. What In Courses?
 6. How to Submit Your Assignment?
@@ -16,7 +15,6 @@ Edugate is a shortcut for "educational gateway." It's a platform designed to boo
 2. When you open the university website scroll and Click on edugate
 
 ![](https://github.com/EmanHammash03/SSD-Section1/blob/main/Screenshot%202024-03-19%20010410.png)
-![Screenshot 2024-03-18 222206](https://github.com/EmanHammash03/SSD-Section1/assets/163287280/6a1e9ee6-6a6b-49e9-9a02-ee8ea2fe9131)
 
 # How To signin ?
 There's a two types when you login you should click on the asu white button like this 
