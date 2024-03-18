@@ -1,10 +1,11 @@
 
 1. [Introduction](#table1)
-1. [What is edugate?](# What is edugate?)
-2. How to find edugate?
-3. How To sign in?
-4. How to find your courses?
-5. What in Courses?
+1. [What is Edugate?](# What is edugate?)
+2. How To Find Edugate?
+3. How To Sign In?
+4. How To Find Your Courses?
+5. What In Courses?
+6. How to Submit Your Assignment?
 
 
 # What is edugate?
@@ -27,5 +28,7 @@ Here where you find your courses in boxes like THIS!!
 ![](https://github.com/EmanHammash03/SSD-Section1/blob/main/Screenshot%202024-03-18%20222206.png)
 
 # What in Courses?
+You will find Course material or course assignment with different icons
+![](https://github.com/EmanHammash03/SSD-Section1/blob/main/Screenshot%202024-03-18%20222131.png)
 
-
+# How to Submit Your Assignment?
