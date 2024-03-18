@@ -1,11 +1,12 @@
 # Edugate ASU
-1. What is edugate ?
-2. How to find edugate ?
-3. How To signin ?
-4. How to find your courses ?
+1. [Introduction](#table1)
+1. [What is edugate?](# What is edugate?)
+2. How to find edugate?
+3. How To sign in?
+4. How to find your courses?
 
 
-# What is edugate ?
+# What is edugate?
 Edugate is a shortcut for "educational gateway." It's a platform designed to boost e-learning by offering courses and aiding in assignment completion.
 
 # How to find edugate ?
