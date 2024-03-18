@@ -1,0 +1,13 @@
+# Edugate ASU
+1. What is edugate ?
+2. How to find edugate ?
+3. How To signin ?
+4. How to find your courses ?
+
+
+# What is edugate ?
+Edugate is a shortcut for "educational gateway." It's a platform designed to boost e-learning by offering courses and aiding in assignment completion.
+
+# How to find edugate ?
+1. Open Chrome and search for Applied Science Private University (https://www.asu.edu.jo/en/Pages/default.aspx)
+2. When you open the university website scroll and Click on edugate
